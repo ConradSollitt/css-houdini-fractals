@@ -1,3 +1,5 @@
+
+
 # CSS Houdini Fractals
 
 Drawing Fractals with CSS Houdini.
@@ -98,7 +100,7 @@ The type of HTML element and class name does not matter, rather height and width
         --colors: #000 #222 #444 #666 #888 #aaa #ccc;
 
     [--shape] = One of [line, circle, square]
-    [--debug-to-console] and [-show-origin] = 0 or 1
+    [--debug-to-console] and [--show-origin] = 0 or 1
 */
 .fractals {
     --colors: red green blue cyan magenta yellow;
